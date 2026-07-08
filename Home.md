@@ -511,3 +511,34 @@ Suggestions:
 
 ----------------------------------------
 
+
+# AI Agent Log
+
+## Issue
+AI: Create backend/api.py
+
+Time:
+2026-07-08 21:06:57
+
+Branch:
+ai-fix-1783525014
+
+Pull Request:
+https://github.com/ThrupthiBhandary/test-todo/pull/167
+
+Task:
+CREATE_FILE
+
+Files:
+['backend/api.py']
+
+AI Review:
+
+Summary:
+Adds a FastAPI endpoint for returning "Hello World".
+Suggestions:
+- Use @app.get("/greeting") instead of @app.get("/hello").
+- Add validation to ensure only "/hello" or "/greeting" routes return "Hello World".
+
+----------------------------------------
+
