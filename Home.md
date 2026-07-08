@@ -480,3 +480,34 @@ Suggestions:
 
 ----------------------------------------
 
+
+# AI Agent Log
+
+## Issue
+AI: create src/components/Navbar.jsx
+
+Time:
+2026-07-08 21:06:12
+
+Branch:
+ai-fix-1783524967
+
+Pull Request:
+https://github.com/ThrupthiBhandary/test-todo/pull/165
+
+Task:
+CREATE_FILE
+
+Files:
+['src/components/Navbar.jsx']
+
+AI Review:
+
+Summary:
+Adds a profile dropdown menu to Navbar component.
+Suggestions:
+- Use consistent indentation for better readability.
+- Add event handler for logout option.
+
+----------------------------------------
+
